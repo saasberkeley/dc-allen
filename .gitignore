@@ -11,3 +11,24 @@ __pycache__/
 .ipynb_checkpoints/
 assets/textbook.pdf
 LFP Data.mat
+
+# Raw & condensed electrophysiological recordings
+Allen Recordings/
+*.h5
+*.nwb
+
+# Large intermediate spectral archives (keep lightweight CSVs & PNGs)
+motif_results/*.npz
+
+# Logs & manifest dumps (uncomment if you want to keep manifests tracked)
+condense_log.jsonl
+run.log
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# macOS clutter
+.DS_Store
